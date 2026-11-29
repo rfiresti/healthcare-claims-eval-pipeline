@@ -60,14 +60,14 @@ These runs use the same scripts and prompts as the real benchmark, from `benchma
 
 | Run | Real p50 (s) | Stub p50 (s) | Difference |
 | --- | --- | --- | --- |
-| Extraction, 1 user | 9.2 | _fill in_ | |
-| Draft, 1 user | 31.2 | _fill in_ | |
-| Critique, 1 user | 20.0 | _fill in_ | |
-| Draft, 1 user (concurrency run) | 31.4 | _fill in_ | |
-| Draft, 2 users | 50.3 | _fill in_ | |
-| Draft, 4 users | 88.2 | _fill in_ | |
+| Extraction, 1 user | 9.2 | 9.5 | +3.3% |
+| Draft, 1 user | 31.2 | 31.9 | +2.2% |
+| Critique, 1 user | 20.0 | 19.8 | -1.0% |
+| Draft, 1 user (concurrency run) | 31.4 | 31.7 | +1.0% |
+| Draft, 2 users | 50.3 | 51.1 | +1.6% |
+| Draft, 4 users | 88.2 | 89.1 | +1.0% |
 
-Target: every stub p50 within 10% of the real value. The stub also returned 20 of 20 extraction replies that parsed as JSON with all required keys.
+Target: every stub p50 within 10% of the real value. Result: all within 3.3% (stub runs Nov 28, 2026). Draft throughput: 1.90 / 2.34 / 2.68 calls/min at 1 / 2 / 4 users (real: 1.91 / 2.38 / 2.73). The slowest 4-user draft took 90.3 s, just over the 90 s client timeout in `extract.py` and `draft_critique.py`. The stub also returned 20 of 20 extraction replies that parsed as JSON with all required keys.
 
 Known differences:
 - The reference prompt (30 tokens) runs at the flat 17 tokens/s, against 13.5 tokens/s on the real server, so it is about 1 s faster.
