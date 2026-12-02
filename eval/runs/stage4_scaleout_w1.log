@@ -1,0 +1,16 @@
+=== Run: w1 | Workers: 1 | Start UTC: 2026-12-02 01:01:29 ===
+{
+  "workers": 1,
+  "tasks_total": 6,
+  "completed": 6,
+  "failed": 0,
+  "wall_s": 36.27,
+  "throughput_per_min": 9.92,
+  "p50_s": 6.05,
+  "p95_s": 6.13,
+  "errors": []
+}
+real 36.34
+user 0.08
+sys 0.01
+=== End UTC: 2026-12-02 01:02:05 ===
