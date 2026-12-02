@@ -1,0 +1,23 @@
+==========================================
+Host: orchestration-1-appeals | Date: 2026-12-02 00:44:52 UTC
+==========================================
+--- ufw ---
+Status: active
+Logging: on (low)
+Default: deny (incoming), allow (outgoing), deny (routed)
+New profiles: skip
+
+To                         Action      From
+--                         ------      ----
+22/tcp                     ALLOW IN    Anywhere                  
+49528/tcp                  ALLOW IN    Anywhere                  
+8090/tcp                   ALLOW IN    10.4.36.0/24              
+22/tcp (v6)                ALLOW IN    Anywhere (v6)             
+49528/tcp (v6)             ALLOW IN    Anywhere (v6)             
+
+--- containers ---
+/guacamole-exo-guac-guacamole-1 | state=running | restart=always (maxRetry=0) | net=guacamole_exo-guac-net
+/guacamole-exo-watchtower-1 | state=running | restart=unless-stopped (maxRetry=0) | net=guacamole_default
+/icae-stub | state=running | restart=unless-stopped (maxRetry=0) | net=host
+/guacamole-exo-guac-guacd-1 | state=running | restart=always (maxRetry=0) | net=guacamole_exo-guac-net
+
