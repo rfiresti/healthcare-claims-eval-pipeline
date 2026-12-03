@@ -1,4 +1,6 @@
 import json
+import logging
+import threading
 import os
 from pathlib import Path
 from urllib.parse import quote_plus
@@ -36,6 +38,11 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+logger = logging.getLogger("icae_gateway")
+MAX_CONCURRENT_APPEALS = int(os.getenv("MAX_CONCURRENT_APPEALS", "8"))
+_ACTIVE_APPEAL_LOCK = threading.Lock()
+_ACTIVE_APPEAL_COUNT = 0
 
 # in-memory state cache for status polling
 # Postgres remains source of truth for RLS
@@ -147,41 +154,57 @@ async def upload_pdf(
 
 @app.post("/appeal/start")
 def start_appeal(req: AppealRequest, x_tenant_id: str = Header(...)):
+    global _ACTIVE_APPEAL_COUNT
     tenant_id = get_tenant(x_tenant_id)
-    conversation_id = str(uuid4())
+    with _ACTIVE_APPEAL_LOCK:
+        if _ACTIVE_APPEAL_COUNT >= MAX_CONCURRENT_APPEALS:
+            logger.warning(
+                "Rejecting /appeal/start with 503: active=%d limit=%d tenant=%s",
+                _ACTIVE_APPEAL_COUNT,
+                MAX_CONCURRENT_APPEALS,
+                tenant_id,
+            )
+            raise HTTPException(status_code=503, detail="Server Busy (503)")
+        _ACTIVE_APPEAL_COUNT += 1
 
-    run_as_tenant(
-        tenant_id,
-        "INSERT INTO conversations (id, tenant_id) VALUES (%s, %s);",
-        (conversation_id, str(tenant_id)),
-    )
+    try:
+        conversation_id = str(uuid4())
 
-    docs = run_as_tenant(
-        tenant_id,
-        "SELECT id, doc_type, content FROM documents WHERE id IN (%s, %s, %s);",
-        (str(req.denial_id), str(req.eob_id), str(req.policy_id)),
-        fetch_all=True,
-    )
+        run_as_tenant(
+            tenant_id,
+            "INSERT INTO conversations (id, tenant_id) VALUES (%s, %s);",
+            (conversation_id, str(tenant_id)),
+        )
 
-    draft = (
-        f"Appeal / Conversation ID: {conversation_id}\n"
-        f"Session Tenant ID: {tenant_id}\n"
-        f"Documents found under this tenant: {len(docs)}\n\n"
-        f"Draft Appeal: Please review this claim denial against the policy terms."
-    )
+        docs = run_as_tenant(
+            tenant_id,
+            "SELECT id, doc_type, content FROM documents WHERE id IN (%s, %s, %s);",
+            (str(req.denial_id), str(req.eob_id), str(req.policy_id)),
+            fetch_all=True,
+        )
 
-    record = {
-        "appeal_id": conversation_id,
-        "tenant_id": str(tenant_id),
-        "status": "awaiting_approval",
-        "docs_found": len(docs),
-        "draft": draft,
-        "cited_clauses": [],       # Teammates can populate ["CLS-1042", ...] later
-        "critique_passed": True,   # Teammates can set False if grounding check fails
-        "critique_notes": "Placeholder critique check (LangGraph connection pending)",
-    }
-    APPEALS[conversation_id] = record
-    return record
+        draft = (
+            f"Appeal / Conversation ID: {conversation_id}\n"
+            f"Session Tenant ID: {tenant_id}\n"
+            f"Documents found under this tenant: {len(docs)}\n\n"
+            f"Draft Appeal: Please review this claim denial against the policy terms."
+        )
+
+        record = {
+            "appeal_id": conversation_id,
+            "tenant_id": str(tenant_id),
+            "status": "awaiting_approval",
+            "docs_found": len(docs),
+            "draft": draft,
+            "cited_clauses": [],       # Teammates can populate ["CLS-1042", ...] later
+            "critique_passed": True,   # Teammates can set False if grounding check fails
+            "critique_notes": "Placeholder critique check (LangGraph connection pending)",
+        }
+        APPEALS[conversation_id] = record
+        return record
+    finally:
+        with _ACTIVE_APPEAL_LOCK:
+            _ACTIVE_APPEAL_COUNT = max(0, _ACTIVE_APPEAL_COUNT - 1)
 
 
 @app.get("/appeal/{appeal_id}")

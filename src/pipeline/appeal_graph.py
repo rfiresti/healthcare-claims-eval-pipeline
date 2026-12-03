@@ -5,9 +5,9 @@ from langgraph.checkpoint.memory import MemorySaver
 from langgraph.graph import END, START, StateGraph
 from langgraph.types import interrupt
 
-from draft_critique import MAX_REVISIONS, critique_draft, draft_appeal
-from extract import extract
-from retrieve import retrieve
+from src.pipeline.draft_critique import MAX_REVISIONS, critique_draft, draft_appeal
+from src.pipeline.extract import extract
+from src.pipeline.retrieve import retrieve
 
 LLM_SEMAPHORE = threading.BoundedSemaphore(4)
 

@@ -5,8 +5,8 @@ import psycopg
 from langgraph.checkpoint.postgres import PostgresSaver
 from psycopg.rows import dict_row
 
-from appeal_graph import build_appeal_graph
-from retrieve import check_tenant
+from src.pipeline.appeal_graph import build_appeal_graph
+from src.pipeline.retrieve import check_tenant
 
 
 def get_app_db_uri() -> str:
