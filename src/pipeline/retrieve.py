@@ -17,7 +17,7 @@ import uuid
 
 import psycopg
 
-from embedding_settings import MODEL_NAME
+from .embedding_settings import MODEL_NAME
 
 RRF_K = 60
 
