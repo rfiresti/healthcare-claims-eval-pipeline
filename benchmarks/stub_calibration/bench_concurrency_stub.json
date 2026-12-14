@@ -1,0 +1,429 @@
+{
+ "context": {
+  "n_ctx": 16384,
+  "total_slots": 4,
+  "per_slot_n_ctx": [
+   16384,
+   16384,
+   16384,
+   16384
+  ],
+  "longest_draft_prompt_tokens": 1780,
+  "per_request_tokens": 2150
+ },
+ "draft_cap": 350,
+ "rounds": 3,
+ "bursts": [
+  {
+   "users": 1,
+   "calls": 3,
+   "ok": 3,
+   "errors": 0,
+   "elapsed_s": 94.9,
+   "draft_calls_per_min": 1.9,
+   "p50": 31.7,
+   "p95": 31.9,
+   "max": 31.9,
+   "slow": 0,
+   "short_prompt": 0,
+   "early_stop_at_length": 0,
+   "walls_by_round": [
+    [
+     31.9
+    ],
+    [
+     31.7
+    ],
+    [
+     31.3
+    ]
+   ],
+   "first_error": null,
+   "requests": [
+    {
+     "ok": true,
+     "wall": 31.89227298800006,
+     "in_tokens": 1766,
+     "out_tokens": 350,
+     "finish_reason": "length",
+     "cache_n": null,
+     "prefill_ms": 11359.653,
+     "prefill_tps": 155.462,
+     "decode_ms": 20526.986,
+     "decode_tps": 17.051,
+     "text": "Per policy clause CLS-1004, this denial should be reconsidered. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inf",
+     "round": 0,
+     "idx": 0
+    },
+    {
+     "ok": true,
+     "wall": 31.741314778999822,
+     "in_tokens": 1768,
+     "out_tokens": 350,
+     "finish_reason": "length",
+     "cache_n": null,
+     "prefill_ms": 11314.134,
+     "prefill_tps": 156.265,
+     "decode_ms": 20421.606,
+     "decode_tps": 17.139,
+     "text": "Per policy clause CLS-1004, this denial should be reconsidered. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inf",
+     "round": 1,
+     "idx": 0
+    },
+    {
+     "ok": true,
+     "wall": 31.310037369000156,
+     "in_tokens": 1754,
+     "out_tokens": 350,
+     "finish_reason": "length",
+     "cache_n": null,
+     "prefill_ms": 11102.593,
+     "prefill_tps": 157.981,
+     "decode_ms": 20199.734,
+     "decode_tps": 17.327,
+     "text": "Per policy clause CLS-1003, this denial should be reconsidered. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inf",
+     "round": 2,
+     "idx": 0
+    }
+   ]
+  },
+  {
+   "users": 2,
+   "calls": 6,
+   "ok": 6,
+   "errors": 0,
+   "elapsed_s": 153.8,
+   "draft_calls_per_min": 2.34,
+   "p50": 51.1,
+   "p95": 51.6,
+   "max": 51.6,
+   "slow": 0,
+   "short_prompt": 0,
+   "early_stop_at_length": 0,
+   "walls_by_round": [
+    [
+     51.3,
+     51.6
+    ],
+    [
+     50.4,
+     51.1
+    ],
+    [
+     50.8,
+     51.0
+    ]
+   ],
+   "first_error": null,
+   "requests": [
+    {
+     "ok": true,
+     "wall": 51.3154123060001,
+     "in_tokens": 1755,
+     "out_tokens": 350,
+     "finish_reason": "length",
+     "cache_n": null,
+     "prefill_ms": 18203.112,
+     "prefill_tps": 96.412,
+     "decode_ms": 33099.34,
+     "decode_tps": 10.574,
+     "text": "Per policy clause CLS-1002, this denial should be reconsidered. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inf",
+     "round": 0,
+     "idx": 0
+    },
+    {
+     "ok": true,
+     "wall": 51.63025729300011,
+     "in_tokens": 1774,
+     "out_tokens": 350,
+     "finish_reason": "length",
+     "cache_n": null,
+     "prefill_ms": 18441.956,
+     "prefill_tps": 96.194,
+     "decode_ms": 33174.485,
+     "decode_tps": 10.55,
+     "text": "Per policy clause CLS-1001, this denial should be reconsidered. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inf",
+     "round": 0,
+     "idx": 1
+    },
+    {
+     "ok": true,
+     "wall": 50.44252926099989,
+     "in_tokens": 1750,
+     "out_tokens": 350,
+     "finish_reason": "length",
+     "cache_n": null,
+     "prefill_ms": 17862.524,
+     "prefill_tps": 97.97,
+     "decode_ms": 32572.838,
+     "decode_tps": 10.745,
+     "text": "Per policy clause CLS-1002, this denial should be reconsidered. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inf",
+     "round": 1,
+     "idx": 0
+    },
+    {
+     "ok": true,
+     "wall": 51.09999701599986,
+     "in_tokens": 1771,
+     "out_tokens": 350,
+     "finish_reason": "length",
+     "cache_n": null,
+     "prefill_ms": 18235.79,
+     "prefill_tps": 97.117,
+     "decode_ms": 32859.19,
+     "decode_tps": 10.652,
+     "text": "Per policy clause CLS-1004, this denial should be reconsidered. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inf",
+     "round": 1,
+     "idx": 1
+    },
+    {
+     "ok": true,
+     "wall": 50.76161990299988,
+     "in_tokens": 1750,
+     "out_tokens": 350,
+     "finish_reason": "length",
+     "cache_n": null,
+     "prefill_ms": 17975.713,
+     "prefill_tps": 97.354,
+     "decode_ms": 32779.241,
+     "decode_tps": 10.677,
+     "text": "Per policy clause CLS-1001, this denial should be reconsidered. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inf",
+     "round": 2,
+     "idx": 0
+    },
+    {
+     "ok": true,
+     "wall": 51.02652238000019,
+     "in_tokens": 1770,
+     "out_tokens": 350,
+     "finish_reason": "length",
+     "cache_n": null,
+     "prefill_ms": 18202.835,
+     "prefill_tps": 97.238,
+     "decode_ms": 32818.338,
+     "decode_tps": 10.665,
+     "text": "Per policy clause CLS-1003, this denial should be reconsidered. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inf",
+     "round": 2,
+     "idx": 1
+    }
+   ]
+  },
+  {
+   "users": 4,
+   "calls": 12,
+   "ok": 12,
+   "errors": 0,
+   "elapsed_s": 269.1,
+   "draft_calls_per_min": 2.68,
+   "p50": 89.1,
+   "p95": 90.3,
+   "max": 90.3,
+   "slow": 12,
+   "short_prompt": 0,
+   "early_stop_at_length": 0,
+   "walls_by_round": [
+    [
+     88.6,
+     89.0,
+     89.8,
+     89.1
+    ],
+    [
+     90.3,
+     90.3,
+     89.8,
+     89.9
+    ],
+    [
+     89.0,
+     88.2,
+     88.4,
+     88.9
+    ]
+   ],
+   "first_error": null,
+   "requests": [
+    {
+     "ok": true,
+     "wall": 88.60708355299994,
+     "in_tokens": 1772,
+     "out_tokens": 350,
+     "finish_reason": "length",
+     "cache_n": null,
+     "prefill_ms": 31631.163,
+     "prefill_tps": 56.021,
+     "decode_ms": 56964.234,
+     "decode_tps": 6.144,
+     "text": "Per policy clause CLS-1002, this denial should be reconsidered. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inf",
+     "round": 0,
+     "idx": 0
+    },
+    {
+     "ok": true,
+     "wall": 88.98358761700001,
+     "in_tokens": 1772,
+     "out_tokens": 350,
+     "finish_reason": "length",
+     "cache_n": null,
+     "prefill_ms": 31766.621,
+     "prefill_tps": 55.782,
+     "decode_ms": 57208.179,
+     "decode_tps": 6.118,
+     "text": "Per policy clause CLS-1004, this denial should be reconsidered. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inf",
+     "round": 0,
+     "idx": 1
+    },
+    {
+     "ok": true,
+     "wall": 89.82177718699995,
+     "in_tokens": 1770,
+     "out_tokens": 350,
+     "finish_reason": "length",
+     "cache_n": null,
+     "prefill_ms": 32042.25,
+     "prefill_tps": 55.24,
+     "decode_ms": 57769.759,
+     "decode_tps": 6.059,
+     "text": "Per policy clause CLS-1001, this denial should be reconsidered. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inf",
+     "round": 0,
+     "idx": 2
+    },
+    {
+     "ok": true,
+     "wall": 89.14135360199998,
+     "in_tokens": 1770,
+     "out_tokens": 350,
+     "finish_reason": "length",
+     "cache_n": null,
+     "prefill_ms": 31799.567,
+     "prefill_tps": 55.661,
+     "decode_ms": 57332.22,
+     "decode_tps": 6.105,
+     "text": "Per policy clause CLS-1001, this denial should be reconsidered. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inf",
+     "round": 0,
+     "idx": 3
+    },
+    {
+     "ok": true,
+     "wall": 90.3045024359999,
+     "in_tokens": 1769,
+     "out_tokens": 350,
+     "finish_reason": "length",
+     "cache_n": null,
+     "prefill_ms": 32200.188,
+     "prefill_tps": 54.938,
+     "decode_ms": 58087.327,
+     "decode_tps": 6.025,
+     "text": "Per policy clause CLS-1004, this denial should be reconsidered. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inf",
+     "round": 1,
+     "idx": 0
+    },
+    {
+     "ok": true,
+     "wall": 90.30280338399962,
+     "in_tokens": 1766,
+     "out_tokens": 350,
+     "finish_reason": "length",
+     "cache_n": null,
+     "prefill_ms": 32165.657,
+     "prefill_tps": 54.903,
+     "decode_ms": 58123.605,
+     "decode_tps": 6.022,
+     "text": "Per policy clause CLS-1003, this denial should be reconsidered. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inf",
+     "round": 1,
+     "idx": 1
+    },
+    {
+     "ok": true,
+     "wall": 89.78764916199998,
+     "in_tokens": 1778,
+     "out_tokens": 350,
+     "finish_reason": "length",
+     "cache_n": null,
+     "prefill_ms": 32122.787,
+     "prefill_tps": 55.35,
+     "decode_ms": 57654.376,
+     "decode_tps": 6.071,
+     "text": "Per policy clause CLS-1002, this denial should be reconsidered. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inf",
+     "round": 1,
+     "idx": 2
+    },
+    {
+     "ok": true,
+     "wall": 89.94719440299968,
+     "in_tokens": 1780,
+     "out_tokens": 350,
+     "finish_reason": "length",
+     "cache_n": null,
+     "prefill_ms": 32204.133,
+     "prefill_tps": 55.272,
+     "decode_ms": 57735.434,
+     "decode_tps": 6.062,
+     "text": "Per policy clause CLS-1003, this denial should be reconsidered. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inf",
+     "round": 1,
+     "idx": 3
+    },
+    {
+     "ok": true,
+     "wall": 89.01198915699979,
+     "in_tokens": 1754,
+     "out_tokens": 350,
+     "finish_reason": "length",
+     "cache_n": null,
+     "prefill_ms": 31559.375,
+     "prefill_tps": 55.578,
+     "decode_ms": 57418.207,
+     "decode_tps": 6.096,
+     "text": "Per policy clause CLS-1001, this denial should be reconsidered. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inf",
+     "round": 2,
+     "idx": 0
+    },
+    {
+     "ok": true,
+     "wall": 88.20104400499986,
+     "in_tokens": 1765,
+     "out_tokens": 350,
+     "finish_reason": "length",
+     "cache_n": null,
+     "prefill_ms": 31405.744,
+     "prefill_tps": 56.2,
+     "decode_ms": 56782.59,
+     "decode_tps": 6.164,
+     "text": "Per policy clause CLS-1003, this denial should be reconsidered. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inf",
+     "round": 2,
+     "idx": 1
+    },
+    {
+     "ok": true,
+     "wall": 88.38008755100009,
+     "in_tokens": 1772,
+     "out_tokens": 350,
+     "finish_reason": "length",
+     "cache_n": null,
+     "prefill_ms": 31549.391,
+     "prefill_tps": 56.166,
+     "decode_ms": 56816.972,
+     "decode_tps": 6.16,
+     "text": "Per policy clause CLS-1003, this denial should be reconsidered. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inf",
+     "round": 2,
+     "idx": 2
+    },
+    {
+     "ok": true,
+     "wall": 88.94661919300006,
+     "in_tokens": 1766,
+     "out_tokens": 350,
+     "finish_reason": "length",
+     "cache_n": null,
+     "prefill_ms": 31681.776,
+     "prefill_tps": 55.742,
+     "decode_ms": 57249.228,
+     "decode_tps": 6.114,
+     "text": "Per policy clause CLS-1004, this denial should be reconsidered. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inference. This is placeholder text from the calibrated stub endpoint. It stands in for model output so the pipeline can run end to end without inf",
+     "round": 2,
+     "idx": 3
+    }
+   ]
+  }
+ ]
+}
