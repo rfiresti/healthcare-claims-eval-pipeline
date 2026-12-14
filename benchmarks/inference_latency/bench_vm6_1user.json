@@ -1,0 +1,91 @@
+{
+ "context": {
+  "n_ctx": 8192,
+  "total_slots": 4,
+  "per_slot_n_ctx": [
+   8192,
+   8192,
+   8192,
+   8192
+  ],
+  "longest_draft_prompt_tokens": 1784,
+  "per_request_tokens": 2154
+ },
+ "draft_cap": 350,
+ "rounds": 3,
+ "bursts": [
+  {
+   "users": 1,
+   "calls": 3,
+   "ok": 3,
+   "errors": 0,
+   "elapsed_s": 177.9,
+   "draft_calls_per_min": 1.01,
+   "p50": 59.9,
+   "p95": 60.1,
+   "max": 60.1,
+   "slow": 0,
+   "short_prompt": 0,
+   "early_stop_at_length": 0,
+   "walls_by_round": [
+    [
+     60.1
+    ],
+    [
+     59.9
+    ],
+    [
+     57.9
+    ]
+   ],
+   "first_error": null,
+   "requests": [
+    {
+     "ok": true,
+     "wall": 60.11664126699998,
+     "in_tokens": 1769,
+     "out_tokens": 350,
+     "finish_reason": "length",
+     "cache_n": 0,
+     "prefill_ms": 11081.274,
+     "prefill_tps": 159.63868414407946,
+     "decode_ms": 49021.533,
+     "decode_tps": 7.119320401506008,
+     "text": "[Date]\n\nLakeshore Benefits Group\nClaims Determination Notice\nMember ID: PAT-68600\nClaim number: CLM-000413\n\nRe: Appeal of Claim Denial for Services Provided by Westfield Family Practice\n\nDear Claims Determination Team,\n\nI am writing to appeal the denial of my claim for services provided by Westfield Family Practice on January 19-20, 2026. The claim was denied in its entirety, with an amount of $3127.24 denied, citing non-compliance with policy clause CLS-1004.\n\nI respectfully disagree with the denial and believe that the services provided were medically necessary and in line with the policy. According to [CLS-1004], inpatient admission requires proof of clinical deterioration. I would like to request a review of the claim, as I believe that the clinical notes and medical records provided by the provider demonstrate a clear clinical deterioration that justified the inpatient admission.\n\nI would like to request that the plan reviews the claim again, taking into account the clinical notes and medical records provided by the provider. I believe that a re-evaluation of the claim, using staff who were not involved in the original decision, would be beneficial in determining whether the services provided were medically necessary and in line with the policy.\n\nI have attached the supporting documents, including medical records and provider letters, to this appeal. I would appreciate it if the plan could review these documents and consider them in their decision.\n\nI would like to request an expedited review of this appeal, as I need a timely decision to ensure that my medical needs are met. I would appreciate it if the plan could expedite the review process and provide a written decision within 30 days of receiving this appeal.\n\n",
+     "round": 0,
+     "idx": 0
+    },
+    {
+     "ok": true,
+     "wall": 59.861100582000006,
+     "in_tokens": 1763,
+     "out_tokens": 350,
+     "finish_reason": "length",
+     "cache_n": 0,
+     "prefill_ms": 11008.426,
+     "prefill_tps": 160.15005233264048,
+     "decode_ms": 48666.148,
+     "decode_tps": 7.171309305186842,
+     "text": "[Date]\n\nMeridian Mutual Insurance\nClaims Department\n[Address]\n\nRe: Appeal of Claim Number CLM-000418\n\nDear Claims Department,\n\nI am writing to appeal the denial of my claim, CLM-000418, which was denied on November 16, 2026. The claim was denied due to non-compliance with policy clause CLS-1004, which requires proof of clinical deterioration for inpatient admission. I am appealing this decision and providing supporting documentation to demonstrate that the admission was medically necessary.\n\nAs stated in policy clause CLS-2003, a member may ask for a copy of every document, record, and guideline that was relied on in making this decision, free of charge. I am requesting a copy of the clinical notes and medical records that were used to make this decision, as well as any other relevant documentation.\n\nI would like to point out that policy clause CLS-2023 states that services that exceed a stated visit or dollar limit are denied even when they are medically appropriate. However, in this case, the admission was medically necessary and was not excessive. I believe that the denial of this claim is not in line with the policy and that the admission was necessary to treat my condition.\n\nI am attaching the supporting documentation, including medical records and provider letters, to this appeal. I would appreciate it if you could review this documentation and reconsider the denial of my claim.\n\nI would like to request an expedited review of this appeal, as I need the decision sooner for medical reasons. Please let me know if this is possible and if so, what the next steps would be.\n\nThank you for your time and consideration. I look forward to hearing from you soon.\n\nSincerely,\n\n[Your Name",
+     "round": 1,
+     "idx": 0
+    },
+    {
+     "ok": true,
+     "wall": 57.921984216,
+     "in_tokens": 1766,
+     "out_tokens": 350,
+     "finish_reason": "length",
+     "cache_n": 0,
+     "prefill_ms": 11034.586,
+     "prefill_tps": 160.04225260467408,
+     "decode_ms": 46694.695,
+     "decode_tps": 7.474082441270899,
+     "text": "[Date]\n\nMeridian Mutual Insurance\nClaims Department\n[Address]\n\nRe: Appeal of Claim Number CLM-000420\n\nDear Claims Department,\n\nI am writing to appeal the denial of my claim, CLM-000420, which was denied on October 23, 2026. The claim was denied due to non-compliance with policy clause CLS-1003, which states that physical therapy is capped at 20 visits per calendar year.\n\nI understand that the policy limits are in place to ensure responsible use of benefits. However, I believe that my case warrants an exception to this limit. I had a severe injury that required extensive physical therapy to recover. The therapy sessions were spaced out over several weeks, and I was making significant progress towards recovery. Unfortunately, I exceeded the 20-visit limit before I was able to fully recover.\n\nI would like to request that the plan review my case and consider an exception to the 20-visit limit. I believe that my medical records and provider letters will support my claim and demonstrate that the therapy was medically necessary and not excessive.\n\nI would like to request an expedited review of my appeal, as I am experiencing ongoing medical issues related to my injury and require a timely resolution.\n\nI have attached the following supporting documents to this appeal:\n\n* Medical records from Westfield Family Practice\n* Provider letters from my physical therapist\n* Receipts for the physical therapy sessions\n\nI would appreciate it if you could review my appeal and provide a written decision within the next 30 days. If the denial is upheld, I would like to request an independent external review at no cost.\n\nThank you for your time and consideration. Please do not hesitate to contact me if you require any additional information.\n\n",
+     "round": 2,
+     "idx": 0
+    }
+   ]
+  }
+ ]
+}

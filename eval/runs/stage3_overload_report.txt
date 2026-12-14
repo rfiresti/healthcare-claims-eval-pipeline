@@ -1,0 +1,14 @@
+Stage 3 Overload & Timeout Report
+================================
+Endpoint tested: api.app.start_appeal (30 concurrent threads, MAX_CONCURRENT_APPEALS=4)
+Total concurrent requests (N): 30
+HTTP 200 (accepted/completed) calls: 4
+HTTP 503 ("Server Busy (503)") rejections: 26 (86.7%)
+Other outcomes: 0 (sample: none)
+Sample 503 detail: Server Busy (503)
+Mean call latency: 0.0065s | Max call latency: 0.0471s
+
+LLM Client Timeout Configuration:
+- src/pipeline/extract.py: timeout_s = 90.0
+- src/pipeline/draft_critique.py: timeout_s = 90.0
+- Calibrated low-mode stub notes: 4-user draft runs take ~89-90.3s (plus slot wait time when saturated), approaching/exceeding the 90s client timeout under multi-worker load.
